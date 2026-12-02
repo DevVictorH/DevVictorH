@@ -37,8 +37,8 @@ Tenho foco no desenvolvimento back-end, além de experiência na construção de
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DevVictorH&show_icons=true&theme=tokyonight&hide_border=false&count_private=true&include_all_commits=true" />
-  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevVictorH&layout=compact&theme=tokyonight&hide_border=false&langs_count=8" />
+  <img height="180" alt="GitHub Stats" src="https://github-readme-stats-lac-gamma-91.vercel.app/api?username=DevVictorH&show_icons=true&theme=tokyonight&hide_border=false&count_private=true&include_all_commits=true" />
+  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats-lac-gamma-91.vercel.app/api/top-langs/?username=DevVictorH&layout=compact&theme=tokyonight&hide_border=false&langs_count=8" />
 </p>
 
 ---
